@@ -1,0 +1,54 @@
+# Storyline Update! - v1.3
+This update brings new Questlines about the main Storyline, it continues after Against The Gods Questline and you can proceed and get to the End dimension, adding new content to the modpack and going for more stability.
+
+
+
+Changes and Fixes:
+
+- Improved Performance
+- Improved Loading Screens
+- Created a custom Floating Stronghold Island that can be found around the Overworld
+- Enhanced Farmer's Delight cooking with Hands-On Delight
+- Fixed Lava Dimension Questline not showing in the previous patch
+- Fixed loading screen while launching the modpack
+- Ancient Tomes can be found in some small floating island around the Overworld (Quark)
+- Enhanced Grass with a new Resource Pack
+- Zinc ores spawns in The Undergarden dimension (Create)
+- Uraninite ores spawns in The Undergarden dimension (Powah)
+- Mithril ores spawns in Everdawn dimension (Iron's Spells 'n Spellbooks)
+- Ether ores spawns in Everbright and Source ores spawns in Everdawn (Etheria)
+- Updated Mekanism Questline
+- Updated Powaaaaah on a Skyblock Questline
+- Updated Iron's Spellbooks Questline
+- Removed Source Gem from Loot Chests, it was breaking the progression (Ars Nouveau)
+
+
+Mods:
+
+- Added Floating Stronghold Island (Skyblock)
+- Added Zakarum's Ore Control - Universal Ore Control
+- Added Hands-On Delight
+- Added Cosmetic Armor Reworked
+- Added Create Deco
+- Added Blessfulled: Damage Indicators+
+- Added GraveStone Mod
+- Added Gravestone x Curios API Compat
+- Added My Server Is Compatible
+- Added Diegesis
+- Removed Corpse, Corpse x Curios API Compat, Immersive Damage Indicators
+
+
+New Quests:
+
+- The Forbidden Realm
+- Otherside
+
+
+Resource Packs:
+
+- Os' Colorful Grasses (Official)
+- Better Gravestones
+- L_Ender 's Cataclysm Reimagined
+
+
+ALWAYS MAKE A BACKUP OF YOUR WORLD
