@@ -1,0 +1,31 @@
+# Maintenance Update - v1.4
+This update brings small changes, improvements to the JEI menu and some QoL mods while going for more stability.
+
+
+
+Changes and Fixes:
+
+- Improved Performance
+- Introduced a new RPG Cursor in-game
+- Improved JEI menu loading, it's more fast than before
+- Improved rarity look for Rare, Epic and Legendary Items
+- Improved preview for Mekanism blocks in JEI menu
+- Introduced Diagonal Fences and Walls
+- Introduced a new Elytra system
+
+
+Mods:
+
+- Updated Collective, Just Enough Items (JEI), Just Enough Mekanism Multiblocks
+- Added Zakarum's RPG Cursor
+- Added JEI/EMI Optimizations (IAmFeelix)
+- Added Spawn Modifier (leo_san)
+- Added Diagonal Fences
+- Added Diagonal Walls
+- Added Model Gap Fix
+- Added Item Borders [Neo/Forge]
+- Added Easy Elytra Takeoff
+- Removed Distraction Free Recipes (EMI / REI / JEI)
+
+
+ALWAYS MAKE A BACKUP OF YOUR WORLD
